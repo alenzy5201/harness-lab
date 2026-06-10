@@ -1,0 +1,8 @@
+[submodule "agents_master"]
+	path = agents_master
+	url = https://github.com/alenzy5201/agents_master.git
+	branch = codex/post-mvp-flow-simplification
+[submodule "harnessv3"]
+	path = harnessv3
+	url = https://github.com/alenzy5201/harnessv3.git
+	branch = cert-full
